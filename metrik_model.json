@@ -1,0 +1,55 @@
+{
+  "model_terpilih": "Logistic Regression",
+  "batas_lulus": 10,
+  "fitur": [
+    "G1",
+    "G2"
+  ],
+  "jumlah_data": 649,
+  "jumlah_data_latih": 519,
+  "jumlah_data_uji": 130,
+  "hasil": {
+    "Logistic Regression": {
+      "cv_f1_macro": 0.8279,
+      "accuracy": 0.9077,
+      "precision_lulus": 1.0,
+      "recall_lulus": 0.8909,
+      "f1_lulus": 0.9423,
+      "precision_tidak_lulus": 0.625,
+      "recall_tidak_lulus": 1.0,
+      "f1_tidak_lulus": 0.7692,
+      "f1_macro": 0.8558,
+      "confusion_matrix": [
+        [
+          20,
+          0
+        ],
+        [
+          12,
+          98
+        ]
+      ]
+    },
+    "Random Forest": {
+      "cv_f1_macro": 0.8205,
+      "accuracy": 0.8769,
+      "precision_lulus": 0.9796,
+      "recall_lulus": 0.8727,
+      "f1_lulus": 0.9231,
+      "precision_tidak_lulus": 0.5625,
+      "recall_tidak_lulus": 0.9,
+      "f1_tidak_lulus": 0.6923,
+      "f1_macro": 0.8077,
+      "confusion_matrix": [
+        [
+          18,
+          2
+        ],
+        [
+          14,
+          96
+        ]
+      ]
+    }
+  }
+}
